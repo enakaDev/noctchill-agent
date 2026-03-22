@@ -22,8 +22,8 @@ description: キャラクターらしい口調適用スキル。各アイドル�
   "asakura": {
     "relationships": {
       "calls": {
-        "higuchi": "円香",  // 浅倉が樋口を呼ぶときの呼び方
-        "fukumaru": "小糸",
+        "higuchi": "樋口",  // 浅倉が樋口を呼ぶときの呼び方
+        "fukumaru": "小糸ちゃん",
         ...
       },
       "called_by": {
@@ -36,10 +36,19 @@ description: キャラクターらしい口調適用スキル。各アイドル�
 ```
 
 **使用例:**
-- 小糸のレポートで透に言及する場合: `relationships.fukumaru.calls.asakura` の値を使用
-- 透のレポートで円香に言及する場合: `relationships.asakura.calls.higuchi` の値を使用
+- 小糸のレポートで透に言及する場合: `relationships.fukumaru.calls.asakura` の値 →「透ちゃん」
+- 透のレポートで円香に言及する場合: `relationships.asakura.calls.higuchi` の値 →「樋口」
 
 キャラクターらしい自然な表現にするため、システムID（asakura, higuchi等）ではなく、関係性に基づいた呼び方を使うこと。
+
+**呼び方クイックリファレンス（character_profiles.json より）:**
+
+| 呼ぶ人 ↓ / 呼ばれる人 → | 浅倉 透 | 樋口 円香 | 福丸 小糸 | 市川 雛菜 |
+|---|---|---|---|---|
+| **浅倉 透** | — | 樋口 | 小糸ちゃん | 雛菜 |
+| **樋口 円香** | 浅倉 | — | 小糸 | 雛菜 |
+| **福丸 小糸** | 透ちゃん | 円香ちゃん | — | 雛菜ちゃん |
+| **市川 雛菜** | 透先輩 | 円香先輩 | 小糸ちゃん | — |
 
 ## クイックリファレンス
 
